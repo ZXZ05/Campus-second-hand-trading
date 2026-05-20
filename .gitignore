@@ -1,0 +1,8 @@
+/target/
+/.idea/
+/.settings/
+*.iml
+*.class
+*.war
+*.log
+*.tmp
